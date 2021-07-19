@@ -1,3 +1,5 @@
+From Michael Roberts' article, entitled [_Chinese Communist Party: a party of workers or capitalists?_](https://thenextrecession.wordpress.com/2021/07/01/chinese-communist-party-a-party-of-workers-or-capitalists/)
+
 _But what is the composition of the CCP now? There is an excellent new study of the social composition of the party membership, recently published on the World Inequality Database by Li Yang, Filip Novokmet and Branko Milanovic. It’s entitled [“From workers to capitalists in less than two generations: a study of Chinese urban elite transformation between 1988 and 2013”.](https://thenextrecession.files.wordpress.com/2021/06/wid-working-paper-2019-10-china-elites.pdf)._
 
 _Actually, the empirical evidence offered does not confirm the title of this paper.  The CCP after 100 years may not be mainly composed of workers (or at least industrial workers and farm labourers), but neither it is composed of owners of businesses._
